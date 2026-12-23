@@ -21,7 +21,7 @@
 
 <section id="en" lang="en">
 <h1>BridgeCam Privacy Policy</h1>
-<p class="sub">Last updated: December 15, 2026</p>
+<p class="sub">Last updated: December 18, 2026</p>
 
 <h2>In short</h2>
 <p>BridgeCam does not collect, store on servers or share any personal data. It has no accounts, no ads, no usage analytics and no tracking tools. The developer receives nothing from the app.</p>
@@ -39,17 +39,26 @@
 <p>If you record a video, BridgeCam asks for permission to <em>add</em> items to your Photos library and saves the movie there. The app does not read or change your other photos and videos.</p>
 
 <h2>In-app purchase</h2>
-<p>BridgeCam Pro is bought through Apple’s payment system. BridgeCam never receives or keeps payment data: the device only knows that Pro has been purchased.</p>
+<p>BridgeCam Pro is bought through Apple’s payment system or, on Android, through Google Play. BridgeCam never receives or keeps payment data: the device only knows that Pro has been purchased.</p>
 
 <h2>Local network</h2>
 <p>Video travels directly between your devices, over peer-to-peer Wi‑Fi or your local network, and never goes through the internet or third-party servers. The connection is encrypted with keys created during pairing.</p>
 <p>So that your devices can find each other, BridgeCam announces itself on the local network with the device name you chose, a random identifier and the device type (for example iPhone or iPad). When a viewer asks to pair, or when the broadcasting device starts a live view on a viewer, the device name is sent to that device on the local network. Live-view requests are signed with the key of the pairing, so only devices you paired can start them.</p>
 
+<h2>Notifications (optional, off by default)</h2>
+<p>On iPhone and iPad, the option «Alerts even when the app is closed» lets a paired device that is streaming send you a notification so you can choose to watch. If you turn it on, the app asks for notification permission, and the push token that Apple gives to this device is shared only with the devices you have paired, over the encrypted connection. When a paired device sends you an alert, it passes the token, its own name and a signed invitation to a small relay server run by the developer, which forwards it to the Apple Push Notification service and keeps nothing: no database, no logs of tokens or names. Nothing is sent if you leave the option off. Turning it off removes the token from your paired devices the next time you connect.</p>
+<p>On iPhone and iPad, the «Reachable with the app closed» option (off by default, in the paired-devices card of «Transmit») lets a paired viewer ask you for the live view: you get a notification, tap it and decide whether to allow. This device's push token is shared only with your paired devices, over the encrypted connection, and the asking viewer passes its own name and a signed request to the same relay server, which stores nothing. Nobody is notified from the transmitting side.</p>
 <h2>Data stored on your devices</h2>
 <p>The app stores only on the device, in its settings: your preferences, the pairing code and the connection keys, the name you chose for the device, the list of paired devices (name, optional custom name, device type, key), the preferred device and, for each paired device, the pairing date and a log of use (date, time and length of live sessions). Each installation uses a random identifier that is not linked to you or to your Apple Account. This data never leaves your devices except as described under “Local network”, and it is deleted when you uninstall the app.</p>
 
 <h2>BridgeCam for Windows</h2>
 <p>The Windows viewer, available on the Microsoft Store, works the same way: it receives the video only from devices you paired on your local network. As on Apple devices, the PC name is sent only to the iPhone or iPad on the local network when you ask to pair or connect. Settings and the list of paired devices stay only on your PC, in your user profile, and are deleted when you uninstall the app. The viewer collects no data and sends nothing to the developer or to third parties. The links in the “Info” window (App Store, support, privacy) open in your browser only if you click them.</p>
+
+<h2>BridgeCam for Android</h2>
+<p>The Android app, available on Google Play, works the same way on phones, tablets and TVs: the camera and the microphone are used only to send the live video to the devices you paired, and only while the app is open; video is received only from devices you paired. The device name is sent only to the paired device on the local network when you pair or connect. The app also reads the device tilt sensor, only to keep the image level; this data stays on the device. Settings, pairing keys and the list of paired devices stay only on the device and are deleted when you uninstall the app. The Pro purchase is handled entirely by Google Play. The app collects no data and sends nothing to the developer or to third parties. If you leave «Notification to start the live view» on, Android gives the app a Firebase Cloud Messaging token (a Google service): it is shared only with your paired devices, over the encrypted connection, and their viewer uses it to ask you for the live view through a small relay server run by the developer, which stores nothing. You can turn it off in the settings.</p>
+
+<h2>Connecting by address</h2>
+<p>If you add a device by address, or search the networks you can reach (for example over a VPN), the app contacts only those addresses, directly, to ask which BridgeCam device is there. Nothing goes to the developer or to third parties.</p>
 
 <h2>Children</h2>
 <p>The app collects no data from any user, including children.</p>
@@ -63,7 +72,7 @@
 
 <section id="it" lang="it">
 <h1>Informativa sulla privacy di BridgeCam</h1>
-<p class="sub">Ultimo aggiornamento: 15 dicembre 2026</p>
+<p class="sub">Ultimo aggiornamento: 18 dicembre 2026</p>
 
 <h2>In breve</h2>
 <p>BridgeCam non raccoglie, non salva su server e non condivide alcun dato personale. Non ha account, pubblicità, statistiche d'uso né strumenti di tracciamento. Lo sviluppatore non riceve nulla dall'app.</p>
@@ -81,17 +90,26 @@
 <p>Se registri un video, BridgeCam chiede il permesso di <em>aggiungere</em> elementi alla libreria Foto e salva lì il filmato. L'app non legge né modifica le altre foto e i video della libreria.</p>
 
 <h2>Acquisti in-app</h2>
-<p>BridgeCam Pro si acquista con il sistema di pagamento di Apple. BridgeCam non riceve né conserva dati di pagamento: sul dispositivo rimane solo l'informazione che il Pro è stato acquistato.</p>
+<p>BridgeCam Pro si acquista con il sistema di pagamento di Apple o, su Android, con Google Play. BridgeCam non riceve né conserva dati di pagamento: sul dispositivo rimane solo l'informazione che il Pro è stato acquistato.</p>
 
 <h2>Rete locale</h2>
 <p>Il video viaggia direttamente tra i tuoi dispositivi, tramite Wi‑Fi diretto o la tua rete locale, e non passa da internet né da server di terzi. La connessione è cifrata con chiavi create durante l'abbinamento.</p>
 <p>Perché i tuoi dispositivi si trovino tra loro, BridgeCam si annuncia sulla rete locale con il nome che hai scelto per il dispositivo, un identificativo casuale e il tipo di dispositivo (per esempio iPhone o iPad). Quando un visore chiede di abbinarsi, o quando chi trasmette avvia la diretta su un visore, il nome del dispositivo viene inviato a quel dispositivo sulla rete locale. Le richieste di avvio della diretta sono firmate con la chiave dell'abbinamento, quindi solo i dispositivi che hai abbinato possono avviarle.</p>
 
+<h2>Notifiche (facoltative, spente di default)</h2>
+<p>Su iPhone e iPad l'opzione «Avvisi anche con l'app chiusa» permette a un dispositivo abbinato che sta trasmettendo di mandarti una notifica per scegliere se guardare. Se la attivi, l'app chiede il permesso per le notifiche e il token push che Apple assegna a questo dispositivo viene condiviso solo con i dispositivi che hai abbinato, sulla connessione cifrata. Quando un dispositivo abbinato ti manda un avviso, passa il token, il proprio nome e un invito firmato a un piccolo server di inoltro gestito dallo sviluppatore, che lo gira al servizio di notifiche push di Apple e non conserva niente: nessun database, nessun registro di token o nomi. Se lasci l'opzione spenta non viene inviato nulla. Spegnendola, il token viene tolto dai dispositivi abbinati alla connessione successiva.</p>
+<p>Su iPhone e iPad l'opzione «Raggiungibile con l'app chiusa» (spenta di default, nella scheda dei dispositivi abbinati di «Trasmetti») permette a un visore abbinato di chiederti la diretta: ricevi una notifica, la tocchi e scegli tu se consentire. Il token push di questo dispositivo viene condiviso solo con i dispositivi abbinati, sulla connessione cifrata, e il visore che chiede passa il proprio nome e una richiesta firmata allo stesso server di inoltro, che non conserva niente. Nessuno viene avvisato da chi trasmette.</p>
 <h2>Dati salvati sul dispositivo</h2>
 <p>L'app salva solo sul dispositivo, nelle impostazioni dell'app: le tue preferenze, il codice di abbinamento e le chiavi di collegamento, il nome che hai scelto per questo dispositivo, l'elenco dei dispositivi abbinati (nome, eventuale nome personalizzato, tipo di dispositivo, chiave), il dispositivo preferito e, per ogni dispositivo abbinato, la data di abbinamento e il registro degli utilizzi (data, ora e durata delle dirette). Ogni installazione dell'app usa un identificativo casuale, che non è collegato a te né al tuo Apple Account. Questi dati non lasciano i tuoi dispositivi, salvo quanto descritto in «Rete locale», e vengono eliminati disinstallando l'app.</p>
 
 <h2>BridgeCam per Windows</h2>
 <p>Il visore per Windows, disponibile sul Microsoft Store, funziona allo stesso modo: riceve il video solo dai dispositivi che hai abbinato sulla tua rete locale. Come sui dispositivi Apple, il nome del PC viene inviato solo all'iPhone o iPad sulla rete locale quando chiedi di abbinarti o di collegarti. Impostazioni ed elenco dei dispositivi abbinati restano solo sul tuo PC, nel tuo profilo utente, e vengono eliminati disinstallando l'app. Il visore non raccoglie dati e non invia nulla allo sviluppatore né a terzi. I link della finestra «Info» (App Store, assistenza, privacy) si aprono nel browser solo se li clicchi.</p>
+
+<h2>BridgeCam per Android</h2>
+<p>L'app per Android, disponibile su Google Play, funziona allo stesso modo su telefoni, tablet e TV: fotocamera e microfono servono solo a inviare la diretta ai dispositivi che hai abbinato, e solo mentre l'app è aperta; il video si riceve solo dai dispositivi abbinati. Il nome del dispositivo viene inviato solo al dispositivo abbinato sulla rete locale quando ti abbini o ti colleghi. L'app legge anche il sensore di inclinazione, solo per tenere dritta l'immagine; questi dati restano sul dispositivo. Impostazioni, chiavi di abbinamento ed elenco dei dispositivi abbinati restano solo sul dispositivo e vengono eliminati disinstallando l'app. L'acquisto del Pro è gestito interamente da Google Play. Se lasci acceso «Notifica per avviare la diretta», Android assegna all'app un token Firebase Cloud Messaging (servizio di Google): viene condiviso solo con i dispositivi che hai abbinato, sulla connessione cifrata, e lo usa il loro visore per chiederti la diretta tramite un piccolo server di inoltro dello sviluppatore che non conserva niente. Si spegne nelle impostazioni. Per il resto l'app non raccoglie dati e non invia nulla allo sviluppatore né a terzi.</p>
+
+<h2>Collegamento per indirizzo</h2>
+<p>Se aggiungi un dispositivo per indirizzo, o cerchi nelle reti raggiungibili (per esempio con una VPN), l'app contatta direttamente solo quegli indirizzi, per chiedere quale dispositivo BridgeCam c'è. Niente va allo sviluppatore né a terzi.</p>
 
 <h2>Minori</h2>
 <p>L'app non raccoglie dati di nessun utente, minori compresi.</p>
@@ -105,7 +123,7 @@
 
 <section id="es" lang="es">
 <h1>Política de privacidad de BridgeCam</h1>
-<p class="sub">Última actualización: 15 de diciembre de 2026</p>
+<p class="sub">Última actualización: 18 de diciembre de 2026</p>
 
 <h2>En resumen</h2>
 <p>BridgeCam no recopila, no guarda en servidores ni comparte ningún dato personal. No tiene cuentas, publicidad, estadísticas de uso ni herramientas de seguimiento. El desarrollador no recibe nada de la app.</p>
@@ -123,7 +141,7 @@
 <p>Si grabas un vídeo, BridgeCam pide permiso para <em>añadir</em> elementos a la fototeca y guarda allí la grabación. La app no lee ni modifica tus demás fotos y vídeos.</p>
 
 <h2>Compras dentro de la app</h2>
-<p>BridgeCam Pro se compra con el sistema de pago de Apple. BridgeCam no recibe ni conserva datos de pago: en el dispositivo solo queda la información de que Pro se ha comprado.</p>
+<p>BridgeCam Pro se compra con el sistema de pago de Apple o, en Android, con Google Play. BridgeCam no recibe ni conserva datos de pago: en el dispositivo solo queda la información de que Pro se ha comprado.</p>
 
 <h2>Red local</h2>
 <p>El vídeo viaja directamente entre tus dispositivos, por Wi‑Fi directo o por tu red local, y no pasa por internet ni por servidores de terceros. La conexión está cifrada con claves creadas durante la vinculación.</p>
@@ -134,6 +152,12 @@
 
 <h2>BridgeCam para Windows</h2>
 <p>El visor para Windows, disponible en Microsoft Store, funciona igual: recibe el vídeo solo de los dispositivos que has vinculado en tu red local. Como en los dispositivos Apple, el nombre del PC solo se envía al iPhone o iPad por la red local cuando pides vincularte o conectarte. Los ajustes y la lista de dispositivos vinculados quedan solo en tu PC, en tu perfil de usuario, y se eliminan al desinstalar la app. El visor no recopila datos y no envía nada al desarrollador ni a terceros. Los enlaces de la ventana «Info» (App Store, soporte, privacidad) solo se abren en el navegador si haces clic en ellos.</p>
+
+<h2>BridgeCam para Android</h2>
+<p>La app para Android, disponible en Google Play, funciona igual en teléfonos, tabletas y TV: la cámara y el micrófono solo se usan para enviar el directo a los dispositivos que has vinculado, y solo mientras la app está abierta; el vídeo solo se recibe de dispositivos vinculados. El nombre del dispositivo solo se envía al dispositivo vinculado por la red local cuando te vinculas o te conectas. La app también lee el sensor de inclinación, solo para mantener recta la imagen; estos datos se quedan en el dispositivo. Los ajustes, las claves de vinculación y la lista de dispositivos vinculados quedan solo en el dispositivo y se eliminan al desinstalar la app. La compra de Pro la gestiona por completo Google Play. La app no recopila datos y no envía nada al desarrollador ni a terceros.</p>
+
+<h2>Conexión por dirección</h2>
+<p>Si añades un dispositivo por dirección, o buscas en las redes accesibles (por ejemplo con una VPN), la app solo contacta directamente con esas direcciones, para preguntar qué dispositivo BridgeCam hay. Nada va al desarrollador ni a terceros.</p>
 
 <h2>Menores</h2>
 <p>La app no recopila datos de ningún usuario, incluidos los menores.</p>
